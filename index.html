@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Antônio - Portifólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="cabecalho-container">
+      <div class="logo">
+        <h1>Pedro Antônio</h1>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="btn-tema" onclick="dark()">
+        <span id="icone-tema">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="sobre" class="secao-centralizada">
+      <h2>Oi! Eu sou o Pedro</h2>
+      <img src="macaco3.jpg" alt="Minha foto" class="foto-perfil">
+      <p>Tenho 17 anos e estudo no <strong>COTEMIG</strong> no 2º ano do Ensino Médio Técnico.</p>
+      <p>Gosto de programar, jogar videogame e aprender coisas novas todo dia!</p>
+      <p>Quero ser <strong>desenvolvedor full-stack</strong> no futuro.</p>
+    </section>
+
+    <section id="habilidades" class="secao-centralizada">
+      <h2>O que eu sei fazer</h2>
+      <div class="caixas">
+        <div class="caixa">
+          <p>HTML - Faço páginas bonitas</p>
+        </div>
+        <div class="caixa">
+          <p>CSS - Deixo tudo colorido</p>
+        </div>
+        <div class="caixa">
+          <p>JavaScript - Faço coisas acontecerem</p>
+        </div>
+        <div class="caixa">
+          <p>MySQL - Guardo informações</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao-centralizada">
+      <h2>Meus Projetos</h2>
+      <div class="projetos-container">
+        <div class="projeto">
+          <h3>Loja de Capinhas</h3>
+          <p>Site com fotos de capinhas de celular. Tem botão de "Comprar".</p>
+          <button class="btn-projeto" onclick=abrir()>
+            Loja de capinhas com HTML e CSS
+          </button>
+        </div>
+        <div class="projeto">
+          <h3>Site Copiado</h3>
+          <p>Fiz um site igual a um modelo, só com HTML e CSS.</p>
+          <button class="btn-projeto" onclick=abrir()>
+            Site copiado com layout perfeito
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao-centralizada">
+      <h2>Me mande uma mensagem!</h2>
+      <form id="form-contato">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+        <textarea id="mensagem" placeholder="Escreva aqui..." required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p><a href="mail:pedro.antonio.da.cruz.maciel@gmail.com" target="_blank">pedro.antonio.da.cruz.maciel@gmail.com</a></p>
+      <p><a href="https://github.com/pdr01-sys" target="_blank">Git-hub</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2024 Pedro Antônio - Feito com carinho no COTEMIG</p>
+  </footer>
+
+  <dialog id="modal">
+    <div class="modal-conteudo">
+      <button id="fechar-modal" onclick="fechar()">X</button>
+      <p id="texto-modal"><a href="https://pdr01-sys.github.io/anpedd/" target="_blank">Loja de capinhas com HTML e CSS</a></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
