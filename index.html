@@ -9,7 +9,7 @@
 <body>
 
   <header>
-    <div class="cabecalho-container">
+    <div class="cabecalho">
       <div class="logo">
         <h1>Pedro Antônio</h1>
       </div>
@@ -19,23 +19,23 @@
         <a href="#projetos">Projetos</a>
         <a href="#contato">Contato</a>
       </nav>
-      <button id="btn-tema" onclick="dark()">
-        <span id="icone-tema">☀️</span>
+      <button id="btntema" onclick="dark()">
+        <span id="iconetema">☀️</span>
       </button>
     </div>
   </header>
 
   <main>
 
-    <section id="sobre" class="secao-centralizada">
+    <section id="sobre" class="secaocentralizada">
       <h2>Oi! Eu sou o Pedro</h2>
-      <img src="macaco3.jpg" alt="Minha foto" class="foto-perfil">
+      <img src="macaco3.jpg" alt="Minha foto" class="foto">
       <p>Tenho 17 anos e estudo no <strong>COTEMIG</strong> no 2º ano do Ensino Médio Técnico.</p>
       <p>Gosto de programar, jogar videogame e aprender coisas novas todo dia!</p>
       <p>Quero ser <strong>desenvolvedor full-stack</strong> no futuro.</p>
     </section>
 
-    <section id="habilidades" class="secao-centralizada">
+    <section id="skills" class="secaocentralizada">
       <h2>O que eu sei fazer</h2>
       <div class="caixas">
         <div class="caixa">
@@ -53,29 +53,29 @@
       </div>
     </section>
 
-    <section id="projetos" class="secao-centralizada">
+    <section id="projetos" class="secaocentralizada">
       <h2>Meus Projetos</h2>
-      <div class="projetos-container">
+      <div class="projetoscontainer">
         <div class="projeto">
           <h3>Loja de Capinhas</h3>
           <p>Site com fotos de capinhas de celular. Tem botão de "Comprar".</p>
-          <button class="btn-projeto" onclick=abrir()>
+          <button class="btnprojeto" onclick=abrir()>
             Loja de capinhas com HTML e CSS
           </button>
         </div>
         <div class="projeto">
           <h3>Site Copiado</h3>
           <p>Fiz um site igual a um modelo, só com HTML e CSS.</p>
-          <button class="btn-projeto" onclick=abrir()>
+          <button class="btnprojeto" onclick=abrir()>
             Site copiado com layout perfeito
           </button>
         </div>
       </div>
     </section>
 
-    <section id="contato" class="secao-centralizada">
+    <section id="contato" class="secaocentralizada">
       <h2>Me mande uma mensagem!</h2>
-      <form id="form-contato">
+      <form id="formcontato">
         <input type="text" id="nome" placeholder="Seu nome" required>
         <input type="email" id="email" placeholder="Seu e-mail" required>
         <textarea id="mensagem" placeholder="Escreva aqui..." required></textarea>

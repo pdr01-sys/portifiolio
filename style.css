@@ -14,7 +14,7 @@ header {
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
-.cabecalho-container {
+.cabecalho {
   max-width: 1000px;
   margin: 0 auto;
   display: flex;
@@ -49,7 +49,7 @@ nav a:hover {
   color: #ffeb3b;
 }
 
-#btn-tema {
+#btntema {
   background: white;
   color: #4a148c;
   border: none;
@@ -63,11 +63,11 @@ nav a:hover {
   gap: 0.5rem;
 }
 
-#icone-tema {
+#iconetema {
   font-size: 1.1rem;
 }
 
-.secao-centralizada {
+.secaocentralizada {
   padding: 2rem 1rem;
   margin: 1.5rem auto;
   max-width: 800px;
@@ -82,7 +82,7 @@ h2 {
   font-size: 1.8rem;
 }
 
-.foto-perfil {
+.foto {
   width: 130px;
   height: 130px;
   border-radius: 50%;
@@ -110,7 +110,7 @@ h2 {
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.projetos-container {
+.projetoscontainer {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -126,7 +126,7 @@ h2 {
   box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
-.btn-projeto {
+.btnprojeto {
   background: #9c27b0;
   color: white;
   border: none;
@@ -137,13 +137,13 @@ h2 {
   font-weight: bold;
 }
 
-.btn-projeto:hover {
+.btnprojeto:hover {
   background: #7b1fa2;
   transform: scale(1.05);
   transition: 0.2s;
 }
 
-#form-contato {
+#formcontato {
   max-width: 500px;
   margin: 1.5rem auto;
   display: flex;
@@ -151,8 +151,8 @@ h2 {
   gap: 1rem;
 }
 
-#form-contato input,
-#form-contato textarea {
+#formcontato input,
+#formcontato textarea {
   padding: 1rem;
   border: 2px solid #ddd;
   border-radius: 12px;
@@ -160,7 +160,7 @@ h2 {
   text-align: center;
 }
 
-#form-contato button {
+#formcontato button {
   background: #4a148c;
   color: white;
   padding: 1rem;
@@ -171,7 +171,7 @@ h2 {
   font-size: 1.1rem;
 }
 
-#form-contato button:hover {
+#formcontato button:hover {
   background: #6a1b9a;
 }
 

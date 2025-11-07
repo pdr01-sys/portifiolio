@@ -1,7 +1,7 @@
 window.onload = function() {
 
-  var botao = document.getElementById("btn-tema");
-  var icone = document.getElementById("icone-tema");
+  var botao = document.getElementById("btntema");
+  var icone = document.getElementById("iconetema");
   var corpo = document.body;
 
   botao.onclick = function() {
@@ -25,7 +25,7 @@ function fechar() {
   modal.close();
 }
 
-document.getElementById("form-contato").onsubmit = function() {
+document.getElementById("formcontato").onsubmit = function() {
   const nome = document.getElementById("nome").value.trim();
   const email = document.getElementById("email").value.trim();
 
